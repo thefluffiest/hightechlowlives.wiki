@@ -1,4 +1,4 @@
 i stole ken's so i can emoji this bitch up
 
 Pages:
-[NPCs](/wiki/HTLLNPCs.md)
+[NPCs](hightechlowlives/wiki/HTLLNPCs.md)
