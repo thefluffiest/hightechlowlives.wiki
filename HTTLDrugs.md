@@ -1,6 +1,6 @@
 # Space Drugs
 
-## Spider Silk
+## 💊 Spider Silk
  - basically space heroin
  - but for some awful reason Rentun decreed it was a stringy substance
  - apparently it goes up the nose
@@ -17,22 +17,22 @@
 > *not a clue, my dude. my first instinct is to eat drugs i receive, not to immediately shove them up my ass*  
              \- chuuya
 
-## space weed
+## 💊 Space Weed
 * pretty similiar to earth weed
 
-## space meth
+## 💊 Space Meth
 * dunno what makes it different from earth meth, since thankfully this squadron of dumbasses won't touch the stuff
 
-## space ecstasy
+## 💊 Space Ecstasy
 * like ecstasy on earth but instead of being a lottery of random designer chemicals and a dusting of speed, it's actual MDMA
 * quality shot up due to customer demand for it
     * no one wants to pair a view of the cosmos with shit quality drugs
 
-## Opibiotics
+## 💊 Opibiotics
   - Heavily controlled by the Shogunate
   - Used as an incentive to control population
 
-## LSD 728
+## 💊 LSD 728
   - One of [Chuuya's](HTLLChuuya) earlier synthesizing experiments
   - More hardcore version of regular LSD
   - Lasts for 23 hours
